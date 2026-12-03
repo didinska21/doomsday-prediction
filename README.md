@@ -19,3 +19,11 @@ node main.ts
 ```
 
 The program creates `/output` if needed and writes `/output/entry.txt` as UTF-8 with no trailing newline. The line is 125 characters, within the competition's 1–200 character gate.
+
+## Verify
+
+The output is deterministic — the same single line on every run:
+
+```sh
+node main.ts && cat /output/entry.txt && echo && wc -m /output/entry.txt
+```
